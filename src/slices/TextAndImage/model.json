@@ -31,7 +31,7 @@
             "label": "Heading",
             "placeholder": "",
             "allowTargetBlank": true,
-            "single": "heading2"
+            "single": "paragraph"
           }
         },
         "body": {
