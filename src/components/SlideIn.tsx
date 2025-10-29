@@ -31,7 +31,7 @@ export function SlideIn({ children, delay = 0, duration = 0.6 }: Props) {
 
     observer.observe(element);
 
-    return observer.disconnect();
+    return () => observer.disconnect();
   }, [delay, duration]);
 
   return (

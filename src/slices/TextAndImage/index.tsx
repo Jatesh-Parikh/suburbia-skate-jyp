@@ -28,6 +28,7 @@ export type TextAndImageProps = SliceComponentProps<Content.TextAndImageSlice>;
  */
 const TextAndImage: FC<TextAndImageProps> = ({ slice, index }) => {
   const theme = slice.primary.theme;
+
   return (
     <Bounded
       data-slice-type={slice.slice_type}
@@ -49,9 +50,16 @@ const TextAndImage: FC<TextAndImageProps> = ({ slice, index }) => {
           )}
         >
           <SlideIn>
-            <Heading size="lg" as="h2">
-              <PrismicRichText field={slice.primary.heading} />
-            </Heading>
+            <PrismicRichText
+              field={slice.primary.heading}
+              components={{
+                heading2: ({ children }) => (
+                  <Heading as="h2" size="lg">
+                    {children}
+                  </Heading>
+                ),
+              }}
+            />
           </SlideIn>
           <SlideIn>
             <div className="max-w-md text-lg leading-relaxed">
