@@ -1,5 +1,10 @@
 # Prismic + Next.js Minimal Starter
 
+## Key Learnings:
+- Using TypeScript, Next.js, GSAP, and Three.js to build cool websites.
+- Using React Three Fiber along with @react-three/drei for rendering 3D components with React.
+- Developing with accessibility in mind.
+
 Want to quickly get started building your own project with [Prismic][prismic] and [Next.js][nextjs]? This project includes basic configurations and nothing else. The project includes one Rich Text slice, a homepage, and a dynamic page.
 
 - **Demo**: [Open live demo][live-demo]
